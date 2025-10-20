@@ -1,0 +1,37 @@
+{% extends 'cllll/base.html' %}
+{% block title %}Связь и покупка техники{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Связь и покупка техники</h1>
+  <p class="muted">Напишите нам, чтобы получить подборку и оформить покупку.</p>
+  <form method="post" action="#" class="grid" style="margin-top:12px;">
+    {% csrf_token %}
+    <div class="col-6">
+      <label>Имя<br>
+        <input name="name" required style="width:100%; padding:10px; border-radius:8px; border:1px solid rgba(148,163,184,.3); background:#0b1220; color:#e5e7eb;">
+      </label>
+    </div>
+    <div class="col-6">
+      <label>Почта<br>
+        <input type="email" name="email" required style="width:100%; padding:10px; border-radius:8px; border:1px solid rgba(148,163,184,.3); background:#0b1220; color:#e5e7eb;">
+      </label>
+    </div>
+    <div class="col-12">
+      <label>Что хотите купить?<br>
+        <textarea name="message" rows="5" required style="width:100%; padding:10px; border-radius:8px; border:1px solid rgba(148,163,184,.3); background:#0b1220; color:#e5e7eb;"></textarea>
+      </label>
+    </div>
+    <div class="col-12">
+      <button class="btn" type="submit">Отправить запрос</button>
+    </div>
+  </form>
+</section>
+<section class="card" style="margin-top:16px;">
+  <h2>Альтернативные контакты</h2>
+  <ul class="list">
+    <li>Телефон: +7 (999) 123‑45‑67</li>
+    <li>Telegram: @techcard</li>
+    <li>Email: hello@techcard.example</li>
+  </ul>
+</section>
+{% endblock %}
